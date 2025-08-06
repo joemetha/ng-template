@@ -1,0 +1,11 @@
+{
+  "en": {
+    "bundleUrl": "./bundle.en.js"
+  },
+  "de": {
+    "bundleUrl": "./bundle.de.js"
+  },
+  "fr": {
+    "bundleUrl": "./bundle.fr.js"
+  }
+}

@@ -1,0 +1,26 @@
+<div nxLayout="grid">
+  <div nxRow rowJustify="center">
+    <div nxCol="12">
+      <nx-card>
+        <nx-card-header>
+          <h3 nxHeadline="subsection-small" class="nx-margin-bottom-2m" i18n="@@home.title">
+            Bounded Context
+          </h3>
+        </nx-card-header>
+        <p nxCopytext="normal">
+          <button
+            nxButton="primary"
+            type="button"
+            (click)="getGreeting()"
+            i18n="@@home.button.test-greeting"
+          >
+            Test Greeting API
+          </button>
+        </p>
+        <p>
+          {{ greetingMessages() }}
+        </p>
+      </nx-card>
+    </div>
+  </div>
+</div>
